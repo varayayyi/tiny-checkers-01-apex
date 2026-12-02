@@ -1,6 +1,10 @@
 # Apex Checkers (4 KB Python)
 
-Deterministic 8x8 English draughts (OpenSpiel rules) engine written in Python 3.13 standard library, packed within the 4,096-byte `main.py` cap for `tiny-checkers-01-run-20261201`.
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/varayayyi/tiny-checkers-01-apex/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/varayayyi/tiny-checkers-01-apex/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
+Deterministic 8x8 English draughts (OpenSpiel rules) engine written in Python 3.13 standard library, packed within the 4,096-byte `main.py` cap for [`tiny-checkers-01-run-20261201`](https://make.fun/bounty/tiny-checkers-01-run-20261201).
 
 ## Highlights
 - 36-bit ghost-square bitboard with uniform diagonal shifts and exact compulsory multi-jump / crowning-ends-jump move generation.
